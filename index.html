@@ -1,0 +1,13 @@
+<!doctype html>
+<h1>Masala Mandi</h1>
+<p>Tell me what you want to cook.</p>
+<input id="dish" placeholder="e.g. veg pulao">
+<button id="go">Get ingredients</button>
+<p id="result"></p>
+
+<script>
+  document.getElementById("go").onclick = function () {
+    const dish = document.getElementById("dish").value;
+    document.getElementById("result").textContent = "You want to cook " + dish;
+  };
+</script>
